@@ -2,14 +2,18 @@
 
 Versões publicadas no repositório público Onepa Air.
 
-## public-v0.1.3 (primeiro publish real)
+## public-v0.1.4 (primeiro publish real — verify verde)
 
 - Binários Linux + Windows com `CapacityProfile=public-2ch` + `ReleaseChannel=release` + stamp `public-2ch-locked`
 - Verificação via `--buildinfo` (Go 1.26+ já não mostra `-X` em `go version -m`)
 - Teto fixo de **2 canais / 2 ON AIR / 2 running** — não alterável nesta edição
 - EULA proprietária pré-aplicada / assigned (`EULA.md`)
-- SHA-256 (`SHA256SUMS.txt`) + manifesto de proveniência (sem nome do repo privado)
+- SHA-256 (`SHA256SUMS.txt`) com paths flat (basename) alinhados aos assets da Release
 - Automação: apenas tag `public-vX.Y.Z`; verify job no público
+
+## public-v0.1.3
+
+- Publish dos binários OK; verify falhou porque `SHA256SUMS` listava `provenance/build-manifest.json` e o asset na Release é `build-manifest.json`
 
 ## public-v* (espelho público)
 
