@@ -26,26 +26,31 @@ Onepa Air é software de playout profissional com live air, playlist e schedule 
 
 ## Download
 
-Baixe o runtime mais recente na secção de **[Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases)**.
+Baixe o **runtime completo** mais recente na secção de **[Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases)**:
 
-Cada release inclui:
-- Binários compilados (Windows e Linux) com teto **fixo de 2 canais** (não configurável nesta edição)
-- SHA-256 de cada ficheiro
-- Changelog público
-- Licença EULA pré-aplicada / assigned (até 2 canais ON AIR)
+| Ficheiro | Conteúdo |
+|----------|----------|
+| `onepa-air-windows-amd64.zip` | Runtime Windows (recomendado) |
+| `onepa-air-linux-amd64.zip` | Runtime Linux (recomendado) |
+
+Cada zip inclui: `onepa-control`, Operator UI, MediaMTX, FFmpeg/ffprobe, config e scripts de arranque. Também há binários soltos (`onepa-control-*`) para utilizadores avançados — **não** bastam sozinhos para a UI.
+
+Verifique a integridade com `SHA256SUMS.txt`.
 
 ---
 
-## Instalação (resumida)
+## Instalação
 
-1. Descarregue o runtime para o seu sistema operativo da página de Releases.
+1. Descarregue o zip do seu sistema operativo.
 2. Leia e aceite a **[EULA](./EULA.md)** (licença já atribuída até 2 canais).
-3. Extraia o ficheiro.
+3. Extraia o zip para uma pasta (ex.: `C:\OnepaAir` ou `~/onepa-air`).
 4. Inicie:
    - **Windows:** `scripts\run.bat`
-   - **Linux/macOS:** `bash scripts/run.sh`
+   - **Linux:** `bash scripts/run.sh`
 5. Abra no browser: `http://127.0.0.1:8080/`
 6. **Altere as credenciais de acesso no primeiro uso.**
+
+Parar: `scripts\stop.bat` (Windows) ou `bash scripts/stop.sh` (Linux).
 
 ---
 

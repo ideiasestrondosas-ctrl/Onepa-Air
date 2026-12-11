@@ -2,6 +2,13 @@
 
 Versões publicadas no repositório público Onepa Air.
 
+## public-v0.1.5 (runtime completo)
+
+- Zips `onepa-air-windows-amd64.zip` / `onepa-air-linux-amd64.zip` com Operator UI, MediaMTX, FFmpeg/ffprobe, config e `scripts/run.*`
+- Corrige o 404 em `http://127.0.0.1:8080/` quando se corria só o `.exe` solto
+- README alinhado: use o zip, não só o binário `onepa-control-*`
+- Mantém bake `public-2ch` / stamp `public-2ch-locked` + verify de conteúdo do zip
+
 ## public-v0.1.4 (primeiro publish real — verify verde)
 
 - Binários Linux + Windows com `CapacityProfile=public-2ch` + `ReleaseChannel=release` + stamp `public-2ch-locked`
