@@ -1,0 +1,19 @@
+Onepa Air — public mirror licensing notice
+==========================================
+
+Binaries and runtime packages distributed from this repository
+(and from https://onepaair.com) are proprietary software licensed
+under the Onepa Air End-User License Agreement (EULA):
+
+  https://github.com/ideiasestrondosas-ctrl/Onepa-Air/blob/main/EULA.md
+  (local copy: EULA.md in this repository)
+
+Public edition grant (pre-applied / assigned):
+  - Up to 2 concurrent ON AIR channels
+  - No separate License Manager activation required for that limit
+
+Documentation files in this public mirror (README, CHANGELOG, EULA text)
+are provided for public reading. They do not open-source the product
+binaries or source code.
+
+Source code is closed and is not distributed here.

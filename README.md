@@ -4,6 +4,18 @@ Software de playout profissional para emissão linear multi-canal.
 
 **Site:** https://onepaair.com
 
+## Licença (visível a todos)
+
+| Item | Valor |
+|------|-------|
+| Tipo | **EULA proprietária** Onepa Air |
+| Estado | **Pré-aplicada / assigned** na edição pública |
+| Limite | Até **2 canais ON AIR** em simultâneo |
+| Texto integral | **[EULA.md](./EULA.md)** |
+| Aviso curto | **[LICENSE](./LICENSE)** |
+
+Ao descarregar ou usar os binários deste repositório, aceita a [EULA](./EULA.md). O código-fonte **não** é distribuído. Não é necessário License Manager para a edição pública de 2 canais.
+
 ---
 
 ## Descrição
@@ -20,18 +32,20 @@ Cada release inclui:
 - Binários compilados (Windows e Linux)
 - SHA-256 de cada ficheiro
 - Changelog público
+- Licença EULA pré-aplicada (até 2 canais)
 
 ---
 
 ## Instalação (resumida)
 
 1. Descarregue o runtime para o seu sistema operativo da página de Releases.
-2. Extraia o ficheiro.
-3. Inicie:
+2. Leia e aceite a **[EULA](./EULA.md)** (licença já atribuída até 2 canais).
+3. Extraia o ficheiro.
+4. Inicie:
    - **Windows:** `scripts\run.bat`
    - **Linux/macOS:** `bash scripts/run.sh`
-4. Abra no browser: `http://127.0.0.1:8080/`
-5. **Altere as credenciais de acesso no primeiro uso.**
+5. Abra no browser: `http://127.0.0.1:8080/`
+6. **Altere as credenciais de acesso no primeiro uso.**
 
 ---
 
@@ -45,7 +59,7 @@ Cada release inclui:
 | Protocolos de saída | SRT, RTMP, HLS |
 | Canais máximos (edição pública) | 2 em simultâneo |
 | Interface | UI de operador via navegador (`http://127.0.0.1:8080/`) |
-| Licença | EULA proprietária, pré-aplicada (até 2 canais) |
+| Licença | [EULA proprietária](./EULA.md), pré-aplicada (até 2 canais) |
 | Suporte | Issues neste repositório |
 | Código-fonte | Fechado (não distribuído) |
 
@@ -56,9 +70,3 @@ Cada release inclui:
 Reporte bugs ou peça ajuda através da secção de **[Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)**.
 
 Não partilhe tokens, passwords nem ficheiros de diagnóstico com credenciais reais nas Issues.
-
----
-
-## Licença
-
-Os binários distribuídos neste repositório estão sujeitos a uma **EULA proprietária ONEPA Air** (até 2 canais em simultâneo, não redistribuição, não engenharia reversa). O código-fonte não é distribuído publicamente.
