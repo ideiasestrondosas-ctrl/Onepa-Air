@@ -29,10 +29,10 @@ Onepa Air é software de playout profissional com live air, playlist e schedule 
 Baixe o runtime mais recente na secção de **[Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases)**.
 
 Cada release inclui:
-- Binários compilados (Windows e Linux)
+- Binários compilados (Windows e Linux) com teto **fixo de 2 canais** (não configurável nesta edição)
 - SHA-256 de cada ficheiro
 - Changelog público
-- Licença EULA pré-aplicada (até 2 canais)
+- Licença EULA pré-aplicada / assigned (até 2 canais ON AIR)
 
 ---
 
