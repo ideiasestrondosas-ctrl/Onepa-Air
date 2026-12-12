@@ -1,77 +1,91 @@
 # Onepa Air
 
-Software de playout profissional para emissão linear multi-canal.
+Professional playout software for multi-channel linear broadcasting.
 
-**Site:** https://onepaair.com
+**Website:** https://onepaair.com
 
-## Licença (visível a todos)
+> **⚠️ EXPERIMENTAL.** All releases published in this repository are **experimental builds** taken from the ongoing alpha development line. They are provided for evaluation and testing only. They are **not** approved for unattended or production on-air use. Expect changes, rough edges and breaking updates between releases.
 
-| Item | Valor |
+## License (visible to everyone)
+
+| Item | Value |
 |------|-------|
-| Tipo | **EULA proprietária** Onepa Air |
-| Estado | **Pré-aplicada / assigned** na edição pública |
-| Limite | Até **2 canais ON AIR** em simultâneo |
-| Texto integral | **[EULA.md](./EULA.md)** |
-| Aviso curto | **[LICENSE](./LICENSE)** |
+| Type | Onepa Air **proprietary EULA** |
+| Status | **Pre-applied / assigned** in the public edition |
+| Limit | Up to **2 ON AIR channels** at the same time |
+| Full text | **[EULA.md](./EULA.md)** |
+| Short notice | **[LICENSE](./LICENSE)** |
 
-Ao descarregar ou usar os binários deste repositório, aceita a [EULA](./EULA.md). O código-fonte **não** é distribuído. Não é necessário License Manager para a edição pública de 2 canais.
+By downloading or using the binaries in this repository you accept the [EULA](./EULA.md). Source code is **not** distributed. No License Manager is needed for the 2-channel public edition.
 
 ---
 
-## Descrição
+## Description
 
-Onepa Air é software de playout profissional com live air, playlist e schedule automation, media library, CG overlays, EPG, as-run logs, console de operador e Host Admin. Alvo principal: Windows NUC, dual 1080p @ 25fps (AMD AMF). Protocolos de saída: SRT, RTMP, HLS.
+Onepa Air is professional playout software with live air, playlist and schedule automation, media library, CG overlays, EPG, as-run logs, an operator console and Host Admin. Main target: Windows NUC, dual 1080p @ 25 fps (AMD AMF). Output protocols: SRT, RTMP, HLS.
+
+---
+
+## Versioning
+
+Public release tags look like `public-v0.1.5_alpha.104`:
+
+- `public-v0.1.5` — version of the public edition;
+- `_alpha.104` — the development alpha the build was taken from.
+
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.104*).
 
 ---
 
 ## Download
 
-Baixe o **runtime completo** mais recente na secção de **[Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases)**:
+Get the latest **full runtime** from the **[Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases)** page:
 
-| Ficheiro | Conteúdo |
-|----------|----------|
-| `onepa-air-windows-amd64.zip` | Runtime Windows (recomendado) |
-| `onepa-air-linux-amd64.zip` | Runtime Linux (recomendado) |
+| File | Contents |
+|------|----------|
+| `onepa-air-windows-amd64.zip` | Windows runtime (recommended) |
+| `onepa-air-linux-amd64.zip` | Linux runtime (recommended) |
 
-Cada zip inclui: `onepa-control`, Operator UI, MediaMTX, FFmpeg/ffprobe, config e scripts de arranque. Também há binários soltos (`onepa-control-*`) para utilizadores avançados — **não** bastam sozinhos para a UI.
+Each zip includes `onepa-control`, the Operator UI, MediaMTX, FFmpeg/ffprobe, config and start scripts. Standalone binaries (`onepa-control-*`) are also attached for advanced users — on their own they do **not** serve the UI.
 
-Verifique a integridade com `SHA256SUMS.txt`.
+Check integrity with `SHA256SUMS.txt`.
 
 ---
 
-## Instalação
+## Installation
 
-1. Descarregue o zip do seu sistema operativo.
-2. Leia e aceite a **[EULA](./EULA.md)** (licença já atribuída até 2 canais).
-3. Extraia o zip para uma pasta (ex.: `C:\OnepaAir` ou `~/onepa-air`).
-4. Inicie:
+1. Download the zip for your operating system.
+2. Read and accept the **[EULA](./EULA.md)** (licence already assigned for up to 2 channels).
+3. Extract the zip to a folder (e.g. `C:\OnepaAir` or `~/onepa-air`).
+4. Start it:
    - **Windows:** `scripts\run.bat`
    - **Linux:** `bash scripts/run.sh`
-5. Abra no browser: `http://127.0.0.1:8080/`
-6. **Altere as credenciais de acesso no primeiro uso.**
+5. Open in a browser: `http://127.0.0.1:8080/`
+6. **Change the access credentials on first use.**
 
-Parar: `scripts\stop.bat` (Windows) ou `bash scripts/stop.sh` (Linux).
+Stop: `scripts\stop.bat` (Windows) or `bash scripts/stop.sh` (Linux).
 
 ---
 
-## Especificação técnica (edição pública)
+## Technical specification (public edition)
 
-| Item | Valor |
+| Item | Value |
 |------|-------|
-| Produto | Onepa Air |
-| Plataformas | Windows 10/11, Linux (Ubuntu) |
-| Alvo principal | Windows NUC, dual 1080p @ 25fps, AMD AMF |
-| Protocolos de saída | SRT, RTMP, HLS |
-| Canais máximos (edição pública) | 2 em simultâneo |
-| Interface | UI de operador via navegador (`http://127.0.0.1:8080/`) |
-| Licença | [EULA proprietária](./EULA.md), pré-aplicada (até 2 canais) |
-| Suporte | Issues neste repositório |
-| Código-fonte | Fechado (não distribuído) |
+| Product | Onepa Air |
+| Status | **Experimental** (alpha builds) |
+| Platforms | Windows 10/11, Linux (Ubuntu) |
+| Main target | Windows NUC, dual 1080p @ 25 fps, AMD AMF |
+| Output protocols | SRT, RTMP, HLS |
+| Maximum channels (public edition) | 2 at the same time |
+| Interface | Browser-based operator UI (`http://127.0.0.1:8080/`) |
+| License | [Proprietary EULA](./EULA.md), pre-applied (up to 2 channels) |
+| Support | Issues in this repository |
+| Source code | Closed (not distributed) |
 
 ---
 
-## Suporte
+## Support
 
-Reporte bugs ou peça ajuda através da secção de **[Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)**.
+Report bugs or ask for help in **[Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)**.
 
-Não partilhe tokens, passwords nem ficheiros de diagnóstico com credenciais reais nas Issues.
+Do not share tokens, passwords or diagnostic files containing real credentials in Issues.

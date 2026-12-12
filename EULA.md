@@ -1,92 +1,93 @@
 # End-User License Agreement (EULA) — Onepa Air
 
-**Produto:** Onepa Air (edição pública)  
-**Titular:** Ideias Estrondosas / ONEPA  
-**Site:** https://onepaair.com  
-**Versão do texto:** 1.0 — 11 de dezembro de 2026  
-**Edição abrangida:** runtime público com **licença pré-aplicada** até **2 canais ON AIR** em simultâneo
+**Product:** Onepa Air (public edition)  
+**Licensor:** Ideias Estrondosas / ONEPA  
+**Website:** https://onepaair.com  
+**Text version:** 1.1 — 12 December 2026 (English text; replaces the Portuguese text 1.0 of 11 December 2026 with the same terms)  
+**Edition covered:** public runtime with a **pre-applied licence** for up to **2 ON AIR channels** at the same time  
+**Status:** builds distributed under this EULA are **experimental** (alpha) and provided for evaluation and testing
 
-Ao descarregar, instalar ou utilizar o software Onepa Air distribuído neste repositório ou a partir de https://onepaair.com, o utilizador (**Licenciado**) aceita integralmente esta EULA. Se não aceitar, não utilize o software.
-
----
-
-## 1. Concessão de licença (pré-aplicada)
-
-1.1. O Titular concede ao Licenciado uma licença **não exclusiva**, **intransferível**, **não sublicenciável** e **revogável**, para usar o software Onepa Air **apenas** para operação de playout, nos termos desta EULA.
-
-1.2. **Licença pré-aplicada — edição pública:** o runtime público é distribuído com direitos de uso **já atribuídos** (**assigned** / pré-ativados) para até **dois (2) canais ON AIR em simultâneo**. O Licenciado **não** precisa de instalar o License Manager nem de ativar manualmente esta edição pública para esse limite.
-
-1.3. Qualquer capacidade além de 2 canais ON AIR, módulos comerciais adicionais, ou edições Station / Network / Enterprise exige licença comercial separada, fora deste repositório público.
-
-1.4. Esta concessão não transfere propriedade do software. Todos os direitos de propriedade intelectual permanecem no Titular.
+By downloading, installing or using the Onepa Air software distributed in this repository or from https://onepaair.com, the user (**Licensee**) accepts this EULA in full. If you do not accept it, do not use the software.
 
 ---
 
-## 2. Limitações de uso
+## 1. Licence grant (pre-applied)
 
-O Licenciado **não pode**:
+1.1. The Licensor grants the Licensee a **non-exclusive**, **non-transferable**, **non-sublicensable** and **revocable** licence to use the Onepa Air software **only** for playout operation, under the terms of this EULA.
 
-1. Copiar, publicar, alugar, vender, sublicenciar ou **redistribuir** o binário ou o runtime a terceiros (exceto cópia de segurança local para uso próprio).
-2. Fazer engenharia reversa, descompilar, desmontar ou tentar extrair o código-fonte, salvo na medida em que a lei aplicável o permita de forma imperativa.
-3. Contornar, remover ou alterar mecanismos de licenciamento, limites de canais, assinaturas ou marcas.
-4. Usar o software para fins ilícitos ou em violação de direitos de terceiros (incluindo conteúdos/media emitidos).
-5. Remover avisos de copyright, marcas ou esta EULA dos materiais distribuídos.
+1.2. **Pre-applied licence — public edition:** the public runtime is distributed with usage rights **already assigned** (pre-activated) for up to **two (2) ON AIR channels at the same time**. The Licensee does **not** need to install the License Manager or manually activate this public edition for that limit.
 
----
+1.3. Any capacity beyond 2 ON AIR channels, additional commercial modules, or Station / Network / Enterprise editions require a separate commercial licence, outside this public repository.
 
-## 3. Código-fonte
-
-O código-fonte de Onepa Air **não é distribuído** neste repositório público. O repositório público é um espelho de **releases** (binários + documentação + Issues). A existência de documentação sob termos permissivos **não** abre o código-fonte nem os binários sob licença open-source.
+1.4. This grant does not transfer ownership of the software. All intellectual property rights remain with the Licensor.
 
 ---
 
-## 4. Documentação do repositório público
+## 2. Usage restrictions
 
-Os ficheiros de documentação deste espelho (por exemplo `README.md`, `CHANGELOG.md`, esta EULA) podem ser lidos e referenciados publicamente. O uso dos **binários** continua sempre sujeito a esta EULA.
+The Licensee **may not**:
 
----
-
-## 5. Sem garantia (AS IS)
-
-O software é fornecido **“tal como está” (AS IS)**, sem garantias de qualquer tipo, expressas ou implícitas, incluindo comerciabilidade, adequação a um fim específico e não infração. O Titular não garante operação ininterrupta, isenção de erros, nem adequação a obrigações regulatórias de emissão sem validação pelo Licenciado.
-
----
-
-## 6. Limitação de responsabilidade
-
-Na máxima extensão permitida pela lei aplicável, o Titular não responde por danos indiretos, incidentais, especiais, consequenciais ou lucros cessantes decorrentes do uso ou impossibilidade de uso do software.
+1. Copy, publish, rent, sell, sublicense or **redistribute** the binary or the runtime to third parties (except a local backup copy for own use).
+2. Reverse engineer, decompile, disassemble or attempt to extract the source code, except to the extent that applicable law mandatorily permits it.
+3. Circumvent, remove or alter licensing mechanisms, channel limits, signatures or trademarks.
+4. Use the software for unlawful purposes or in breach of third-party rights (including broadcast content/media).
+5. Remove copyright notices, trademarks or this EULA from the distributed materials.
 
 ---
 
-## 7. Suporte
+## 3. Source code
 
-O suporte da edição pública é **limitado** e prestado, sem SLA garantido, através das **Issues** do repositório público Onepa Air e/ou dos canais indicados em https://onepaair.com. Diagnósticos com tokens, passwords ou dados pessoais não devem ser publicados em Issues abertas.
-
----
-
-## 8. Atualizações
-
-Atualizações e novas releases podem ser publicadas neste repositório. A instalação de uma atualização implica aceitação da EULA então vigente, salvo indicação em contrário. Quando disponível, o Titular poderá exigir atualizações assinadas.
+The Onepa Air source code is **not distributed** in this public repository. The public repository is a **releases** mirror (binaries + documentation + Issues). Documentation being readable publicly does **not** open the source code or the binaries under an open-source licence.
 
 ---
 
-## 9. Rescisão
+## 4. Public repository documentation
 
-Esta licença cessa automaticamente se o Licenciado violar qualquer cláusula. Após a cessação, o Licenciado deve deixar de usar o software e destruir as cópias sob o seu controlo, salvo retenção exigida por lei.
-
----
-
-## 10. Lei aplicável
-
-Salvo disposição legal imperativa em contrário, esta EULA rege-se pela lei portuguesa. Foro competente: tribunais da comarca do Titular, sem prejuízo de direitos imperativos do consumidor quando aplicáveis.
+The documentation files of this mirror (for example `README.md`, `CHANGELOG.md`, this EULA) may be read and referenced publicly. Use of the **binaries** always remains subject to this EULA.
 
 ---
 
-## 11. Contacto
+## 5. No warranty (AS IS)
 
-- Site: https://onepaair.com  
+The software is provided **"AS IS"**, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement. The builds are **experimental**. The Licensor does not warrant uninterrupted or error-free operation, nor suitability for regulatory broadcasting obligations without validation by the Licensee.
+
+---
+
+## 6. Limitation of liability
+
+To the maximum extent permitted by applicable law, the Licensor is not liable for indirect, incidental, special or consequential damages, or loss of profits, arising from the use of or inability to use the software.
+
+---
+
+## 7. Support
+
+Support for the public edition is **limited** and provided, with no guaranteed SLA, through the **Issues** of the public Onepa Air repository and/or the channels listed at https://onepaair.com. Diagnostics containing tokens, passwords or personal data must not be posted in public Issues.
+
+---
+
+## 8. Updates
+
+Updates and new releases may be published in this repository. Installing an update implies acceptance of the EULA in force at that time, unless stated otherwise. When available, the Licensor may require signed updates.
+
+---
+
+## 9. Termination
+
+This licence terminates automatically if the Licensee breaches any clause. Upon termination, the Licensee must stop using the software and destroy the copies under their control, except for retention required by law.
+
+---
+
+## 10. Governing law
+
+Unless mandatory legal provisions state otherwise, this EULA is governed by Portuguese law. Competent court: the courts of the Licensor's district, without prejudice to mandatory consumer rights where applicable.
+
+---
+
+## 11. Contact
+
+- Website: https://onepaair.com  
 - Issues: https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues  
 
 ---
 
-**Resumo (não substitui o texto integral):** edição pública com EULA proprietária; licença **pré-aplicada / assigned** até **2 canais ON AIR**; sem redistribuição; sem engenharia reversa; código-fonte fechado; suporte limitado via Issues.
+**Summary (does not replace the full text):** public edition under a proprietary EULA; licence **pre-applied / assigned** for up to **2 ON AIR channels**; experimental builds; no redistribution; no reverse engineering; closed source; limited support via Issues.

@@ -1,38 +1,43 @@
-# Changelog público — Onepa Air
+# Public changelog — Onepa Air
 
-Versões publicadas no repositório público Onepa Air.
+Releases published in the public Onepa Air repository.
 
-## public-v0.1.5 (runtime completo)
+> **EXPERIMENTAL:** every release below is an experimental alpha build for evaluation and testing. Not approved for production on-air use.
 
-- Zips `onepa-air-windows-amd64.zip` / `onepa-air-linux-amd64.zip` com Operator UI, MediaMTX, FFmpeg/ffprobe, config e `scripts/run.*`
-- Corrige o 404 em `http://127.0.0.1:8080/` quando se corria só o `.exe` solto
-- README alinhado: use o zip, não só o binário `onepa-control-*`
-- Mantém bake `public-2ch` / stamp `public-2ch-locked` + verify de conteúdo do zip
+## public-v0.1.5_alpha.104 (EXPERIMENTAL)
 
-## public-v0.1.4 (primeiro publish real — verify verde)
+- **Source build:** OnepaAir v1.76.0-alpha.104.
+- New tag format `public-vX.Y.Z_alpha.N`: the suffix names the development alpha the build was taken from.
+- Login page and header show only the stage badge (`ALPHA 104`); the full version is in the tooltip and in Settings → About.
+- Lab output tooling and diagnostics improvements (no change to default on-air behaviour).
+- All public documentation (README, CHANGELOG, EULA, LICENSE) is now in English.
+- Same public edition limits: up to **2 ON AIR channels**, pre-applied EULA, full runtime zips (Operator UI, MediaMTX, FFmpeg/ffprobe, config, `scripts/run.*`).
 
-- Binários Linux + Windows com `CapacityProfile=public-2ch` + `ReleaseChannel=release` + stamp `public-2ch-locked`
-- Verificação via `--buildinfo` (Go 1.26+ já não mostra `-X` em `go version -m`)
-- Teto fixo de **2 canais / 2 ON AIR / 2 running** — não alterável nesta edição
-- EULA proprietária pré-aplicada / assigned (`EULA.md`)
-- SHA-256 (`SHA256SUMS.txt`) com paths flat (basename) alinhados aos assets da Release
-- Automação: apenas tag `public-vX.Y.Z`; verify job no público
+## public-v0.1.5 (full runtime)
+
+- Zips `onepa-air-windows-amd64.zip` / `onepa-air-linux-amd64.zip` with Operator UI, MediaMTX, FFmpeg/ffprobe, config and `scripts/run.*`.
+- Fixes the 404 on `http://127.0.0.1:8080/` when only the standalone `.exe` was run.
+- README updated: use the zip, not just the `onepa-control-*` binary.
+- Keeps the `public-2ch` bake / `public-2ch-locked` stamp plus zip content verification.
+
+## public-v0.1.4 (first real publish — verification green)
+
+- Linux + Windows binaries with `CapacityProfile=public-2ch`, `ReleaseChannel=release` and stamp `public-2ch-locked`.
+- Verification via `--buildinfo`.
+- Fixed ceiling of **2 channels / 2 ON AIR / 2 running** — cannot be changed in this edition.
+- Proprietary EULA pre-applied / assigned (`EULA.md`).
+- SHA-256 (`SHA256SUMS.txt`) with flat paths matching the release asset names.
 
 ## public-v0.1.3
 
-- Publish dos binários OK; verify falhou porque `SHA256SUMS` listava `provenance/build-manifest.json` e o asset na Release é `build-manifest.json`
-
-## public-v* (espelho público)
-
-- Tags de publicação: `public-v*` (não usa `v1.76.0-alpha.*` do privado)
-- Workflow com verify no repositório público após a Release
+- Binaries published; verification failed because `SHA256SUMS` listed `provenance/build-manifest.json` while the release asset is `build-manifest.json`.
 
 ## docs (EULA)
 
-- EULA proprietária publicada em `EULA.md` (visível a todos)
-- Aviso `LICENSE` com grant pré-aplicado / assigned até 2 canais ON AIR
-- README com secção de licença em destaque + link para a EULA
+- Proprietary EULA published in `EULA.md` (visible to everyone).
+- `LICENSE` notice with the pre-applied / assigned grant for up to 2 ON AIR channels.
+- README with a prominent licence section and a link to the EULA.
 
 ---
 
-> Este changelog é curado manualmente. Não contém mensagens de commit internas do repositório privado.
+> This changelog is curated by hand. It contains no internal commit messages.
