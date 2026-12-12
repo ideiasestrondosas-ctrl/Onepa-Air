@@ -6,6 +6,8 @@ Professional playout software for multi-channel linear broadcasting.
 
 > **⚠️ EXPERIMENTAL.** All releases published in this repository are **experimental builds** taken from the ongoing alpha development line. They are provided for evaluation and testing only. They are **not** approved for unattended or production on-air use. Expect changes, rough edges and breaking updates between releases.
 
+> **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
+
 ## License (visible to everyone)
 
 | Item | Value |

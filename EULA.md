@@ -51,6 +51,8 @@ The documentation files of this mirror (for example `README.md`, `CHANGELOG.md`,
 
 The software is provided **"AS IS"**, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement. The builds are **experimental**. The Licensor does not warrant uninterrupted or error-free operation, nor suitability for regulatory broadcasting obligations without validation by the Licensee.
 
+While the builds are experimental, any binary, asset, link, release tag, name or document published by the Licensor may be changed, renamed, moved or removed at any time without notice. The Licensor accepts no responsibility for allocations, links, mirrors or attributions made by third parties to any of them. Names, tags and links are stable only from the final (non-experimental) release.
+
 ---
 
 ## 6. Limitation of liability
