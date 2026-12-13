@@ -6,6 +6,12 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.1.7_alpha.106 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.106.
+- Internal test, build and local CI improvements (no change to on-air behaviour).
+- Same public edition limits: up to **2 ON AIR channels**, pre-applied EULA, full runtime zips.
+
 ## public-v0.1.6_alpha.105 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.105.
