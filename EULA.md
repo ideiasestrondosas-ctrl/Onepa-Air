@@ -4,7 +4,7 @@
 **Licensor:** Ideias Estrondosas / ONEPA  
 **Website:** https://onepaair.com  
 **Text version:** 1.1 — 12 December 2026 (English text; replaces the Portuguese text 1.0 of 11 December 2026 with the same terms)  
-**Edition covered:** public runtime with a **pre-applied licence** for up to **2 ON AIR channels** at the same time  
+**Edition covered:** public runtime for **1 ON AIR channel**, max 1080p, mandatory overlay, 30 days per process start, local UI/API only  
 **Status:** builds distributed under this EULA are **experimental** (alpha) and provided for evaluation and testing
 
 By downloading, installing or using the Onepa Air software distributed in this repository or from https://onepaair.com, the user (**Licensee**) accepts this EULA in full. If you do not accept it, do not use the software.
@@ -15,11 +15,17 @@ By downloading, installing or using the Onepa Air software distributed in this r
 
 1.1. The Licensor grants the Licensee a **non-exclusive**, **non-transferable**, **non-sublicensable** and **revocable** licence to use the Onepa Air software **only** for playout operation, under the terms of this EULA.
 
-1.2. **Pre-applied licence — public edition:** the public runtime is distributed with usage rights **already assigned** (pre-activated) for up to **two (2) ON AIR channels at the same time**. The Licensee does **not** need to install the License Manager or manually activate this public edition for that limit.
+1.2. **Public edition:** the public runtime allows **one (1) ON AIR channel** at the same time, at most 1920×1080. The Licensee does **not** need to install the License Manager for that limit.
 
-1.3. Any capacity beyond 2 ON AIR channels, additional commercial modules, or Station / Network / Enterprise editions require a separate commercial licence, outside this public repository.
+1.3. Any capacity beyond 1 ON AIR channel, additional commercial modules, or Station / Network / Enterprise editions require a separate commercial licence, outside this public repository.
 
-1.4. This grant does not transfer ownership of the software. All intellectual property rights remain with the Licensor.
+1.4. Each start of the public process may run for **30 days**. After that the application stops. Starting it again begins a new 30-day period. A mandatory **OnepaAir EXPERIMENTAL** overlay is burned into the air output and may not be removed.
+
+1.5. The public UI and API listen only on the local machine (`127.0.0.1`). The Licensee may send one SRT or RTMP output to a receiver that accepts the connection.
+
+1.6. The Licensee may not alter the packaged MediaMTX configuration or replace the packaged FFmpeg.
+
+1.7. This grant does not transfer ownership of the software. All intellectual property rights remain with the Licensor.
 
 ---
 
@@ -92,4 +98,4 @@ Unless mandatory legal provisions state otherwise, this EULA is governed by Port
 
 ---
 
-**Summary (does not replace the full text):** public edition under a proprietary EULA; licence **pre-applied / assigned** for up to **2 ON AIR channels**; experimental builds; no redistribution; no reverse engineering; closed source; limited support via Issues.
+**Summary (does not replace the full text):** public edition under a proprietary EULA; licence **pre-applied / assigned** for **1 ON AIR channel** at up to 1080p, with a mandatory overlay, 30 days per start, and UI/API on 127.0.0.1 only; experimental builds; no redistribution; no reverse engineering; closed source; limited support via Issues. Do not alter the packaged MediaMTX configuration or replace the packaged FFmpeg.

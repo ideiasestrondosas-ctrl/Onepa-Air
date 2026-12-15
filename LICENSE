@@ -12,8 +12,9 @@ Status: EXPERIMENTAL alpha builds, for evaluation and testing only.
 Everything published (binaries, assets, links, tags, names) may change at any time while
 experimental; no responsibility for third-party allocations, links or attributions.
 
-Public edition grant (pre-applied / assigned):
-  - Up to 2 concurrent ON AIR channels
+Public edition grant:
+  - 1 concurrent ON AIR channel, max 1080p
+  - Mandatory overlay; 30 days per process start; UI/API on 127.0.0.1 only
   - No separate License Manager activation required for that limit
 
 Documentation files in this public mirror (README, CHANGELOG, EULA text)

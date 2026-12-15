@@ -6,6 +6,15 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.0_alpha.107 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.107.
+- Public edition is now **1 channel**, max **1080p**, loopback UI/API, mandatory overlay, and a **30-day** run per start.
+- Closed in this edition: CG, client logo, EPG, schedule, live inputs, continuous output, extra destinations, SCTE, reports, extra users, HA, Host Admin, and the other modules listed in the README.
+- No default administrator password. Create the administrator on first start.
+- README adds the product mark, the browser install table, public screenshots, and a short credits note.
+- Previous public 2-channel releases are withdrawn after this release is published and verified.
+
 ## public-v0.1.7_alpha.106 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.106.
