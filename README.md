@@ -32,27 +32,28 @@ Onepa Air is professional playout software with live air, playlist control, a me
 
 ## Versioning
 
-Public release tags look like `public-v0.1.5_alpha.104`:
+Public release tags look like `public-v0.2.2_alpha.108`:
 
-- `public-v0.1.5` — version of the public edition;
-- `_alpha.104` — the development alpha the build was taken from.
+- `public-v0.2.2` — version of the public edition;
+- `_alpha.108` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.104*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.108*).
 
 ---
 
-## What’s new in 1.76.0-alpha.107
+## What’s new in 1.76.0-alpha.108
 
-The public release taken from this source build is `public-v0.2.0_alpha.107`.
+The public release taken from this source build is `public-v0.2.2_alpha.108`.
 
-- The public edition is **1 channel**, max **1080p**.
-- The UI and API listen only on **127.0.0.1**.
-- The **OnepaAir / EXPERIMENTAL** mark is burned into the air output.
-- Each start runs for **30 days**, then the application exits and does not restart itself.
-- First start creates the administrator. There is no default password.
-- Output is one SRT or one RTMP destination.
+- Emergency works while another action is running; if its result is unknown, a warning stays on screen until dismissed.
+- A control command retried with the same request ID is normally not applied twice (best effort: in memory, cleared on restart, up to 15 minutes).
+- The playlist Load dialog stays bound to its channel.
+- The channel view shows the effective output format next to the configured one.
+- Works with FFmpeg builds that removed `-vsync` (uses `-fps_mode`).
 
-The previous public release, `public-v0.1.7_alpha.106`, did not change on-air behaviour. Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
+Public edition limits are unchanged: **1 channel**, max **1080p**, UI/API only on **127.0.0.1**, the **OnepaAir / EXPERIMENTAL** mark burned into the air output, **30 days** per start, administrator created on first start (no default password), one SRT or one RTMP destination.
+
+`public-v0.2.1_alpha.108` was built from the same OnepaAir source version; `public-v0.2.2_alpha.108` only updates this documentation. Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ---
 
@@ -91,13 +92,37 @@ The UI and API listen only on `127.0.0.1`. This public edition has no in-app upd
 
 ---
 
+## Linux requirements
+
+Minimum to install and run the Linux package:
+
+| Item | Minimum | Recommended |
+|------|---------|-------------|
+| Architecture | x86_64 (amd64) | — |
+| Distribution | glibc 2.28 or newer (Ubuntu 20.04+, Debian 10+, RHEL/Rocky/Alma 8+) | Ubuntu 22.04 or 24.04 LTS (tested) |
+| CPU | 4 vCPU | 8 vCPU |
+| RAM | 8 GB | 16 GB |
+| Free disk | 40 GB (package ~400 MB + media) | 80 GB |
+| GPU | Not required (software H.264 encode) | — |
+
+Also needed:
+
+- `bash` and an unzip tool (`sudo apt install unzip` on Ubuntu/Debian if missing);
+- a browser on the same machine (the UI is loopback only; on a server without desktop use an SSH tunnel to port 8080);
+- free local ports 8080, 1935, 8888, 8890 and 9997 (all bound to 127.0.0.1);
+- outbound network to your one SRT or RTMP destination.
+
+Extract with `unzip` (keeps the executable bits), then `bash scripts/run.sh`. No root and no system packages beyond the above are needed: FFmpeg, ffprobe and MediaMTX are included.
+
+---
+
 ## Technical specification (public edition)
 
 | Item | Value |
 |------|-------|
 | Product | Onepa Air |
 | Status | **Experimental** (alpha builds) |
-| Platforms | Windows 10/11, Linux (Ubuntu) |
+| Platforms | Windows 10/11 x64; Linux x86_64 with glibc 2.28+ (see [Linux requirements](#linux-requirements)) |
 | Main target | Local evaluation on Windows or Linux |
 | Output protocols | One SRT or RTMP destination |
 | Maximum channels (public edition) | 1 |
