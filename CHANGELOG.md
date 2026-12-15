@@ -6,6 +6,16 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.1_alpha.108 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.108.
+- Emergency now works while another action is running; if its result is unknown, a warning stays on screen until dismissed.
+- A control command retried with the same request ID is normally not applied twice (best effort: in memory, cleared on restart, up to 15 minutes).
+- The playlist Load dialog stays bound to its channel.
+- The channel view shows the effective output format next to the configured one.
+- Works with FFmpeg builds that removed `-vsync` (uses `-fps_mode`).
+- Same public edition limits: **1 channel**, max **1080p**, loopback UI/API, mandatory overlay, **30-day** run per start.
+
 ## public-v0.2.0_alpha.107 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.107.
