@@ -6,6 +6,13 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.3_alpha.109 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.109.
+- Air commands confirmed in an in-app dialog with channel and item; labelled transport buttons; Emergency easier to read.
+- End-of-playlist fill uses the selected mode (standby or loop); hold is not offered in the public edition.
+- Start scripts run a preflight check and refuse to start when FFmpeg, MediaMTX or the data folder is missing.
+
 ## public-v0.2.2_alpha.108 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.108 (same source version as `public-v0.2.1_alpha.108`).

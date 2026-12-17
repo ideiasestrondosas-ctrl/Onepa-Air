@@ -32,28 +32,27 @@ Onepa Air is professional playout software with live air, playlist control, a me
 
 ## Versioning
 
-Public release tags look like `public-v0.2.2_alpha.108`:
+Public release tags look like `public-v0.2.3_alpha.109`:
 
-- `public-v0.2.2` — version of the public edition;
-- `_alpha.108` — the development alpha the build was taken from.
+- `public-v0.2.3` — version of the public edition;
+- `_alpha.109` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.108*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.109*).
 
 ---
 
-## What’s new in 1.76.0-alpha.108
+## What’s new in 1.76.0-alpha.109
 
-The public release taken from this source build is `public-v0.2.2_alpha.108`.
+The public release taken from this source build is `public-v0.2.3_alpha.109`.
 
-- Emergency works while another action is running; if its result is unknown, a warning stays on screen until dismissed.
-- A control command retried with the same request ID is normally not applied twice (best effort: in memory, cleared on restart, up to 15 minutes).
-- The playlist Load dialog stays bound to its channel.
-- The channel view shows the effective output format next to the configured one.
-- Works with FFmpeg builds that removed `-vsync` (uses `-fps_mode`).
+- Stop, Take and Skip while on air, and Emergency, ask for confirmation in an in-app dialog that names the channel and the item on air. Focus starts on Cancel (Emergency: Confirm); Escape or Cancel sends nothing.
+- Transport buttons show an icon and a label; Emergency is as large as Take, with readable contrast in light and dark themes.
+- At the end of the playlist the channel uses the selected fill mode (standby or loop). The hold option is not offered in the public edition.
+- The start scripts check FFmpeg, MediaMTX and the data folder before starting and refuse to start if something is missing.
 
 Public edition limits are unchanged: **1 channel**, max **1080p**, UI/API only on **127.0.0.1**, the **OnepaAir / EXPERIMENTAL** mark burned into the air output, **30 days** per start, administrator created on first start (no default password), one SRT or one RTMP destination.
 
-`public-v0.2.1_alpha.108` was built from the same OnepaAir source version; `public-v0.2.2_alpha.108` only updates this documentation. Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
+Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ---
 
