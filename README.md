@@ -39,7 +39,7 @@ with the full runtime included (FFmpeg, ffprobe, MediaMTX, UI).
 <a id="whats-new"></a>
 ## What’s new in 1.76.0-alpha.110
 
-The public release taken from this source build is `public-v0.2.7_alpha.110`.
+The public release taken from this source build is `public-v0.2.8_alpha.110`.
 
 The public repository now includes a dark-mode logo, a clearer overview of the public edition, new playout and tour captures, and issue forms for bug reports and feature requests.
 
@@ -130,9 +130,9 @@ Screens that belong to modules closed in this public edition are not shown here.
 
 ## Versioning
 
-Public release tags look like `public-v0.2.7_alpha.110`:
+Public release tags look like `public-v0.2.8_alpha.110`:
 
-- `public-v0.2.7` — version of the public edition;
+- `public-v0.2.8` — version of the public edition;
 - `_alpha.110` — the development alpha the build was taken from.
 
 Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.110*).
@@ -159,6 +159,9 @@ Do not share tokens, passwords or diagnostic files containing real credentials i
 
 ## Credits
 
+<details>
+<summary>View project credits</summary>
+
 Onepa Air is developed with implementation and independent review passes, then accepted or rejected by the product owner.
 
 | Tool / Agent | Role |
@@ -170,5 +173,7 @@ Onepa Air is developed with implementation and independent review passes, then a
 | Gemini (Google) | UI and repository review |
 | OpenCode | Local review and validation passes |
 | T3 Code | Review coordination across those passes |
+
+</details>
 
 Public packages are built for Windows and Linux.
