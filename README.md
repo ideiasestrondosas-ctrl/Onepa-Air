@@ -28,7 +28,7 @@ with the full runtime included (FFmpeg, ffprobe, MediaMTX, UI).
 > Public edition: **1 ON AIR channel**, max **1080p**, **30 days per start**, mandatory **OnepaAir / EXPERIMENTAL** overlay,
 > **UI and API only on 127.0.0.1**, **one SRT or RTMP destination**.
 
-<p align="center"><img src="screenshots/02_playout.png" width="860" alt="Onepa Air alpha.110 showing a synthetic clip playing in the rundown and the channel on air"></p>
+<p align="center"><a href="screenshots/tour.gif"><img src="screenshots/02_playout.png" width="860" alt="Onepa Air alpha.110 showing a synthetic clip playing in the rundown and the channel on air"></a></p>
 
 [Watch the 12-second tour](screenshots/tour.gif) from sign-in and the media library to the active rundown and as-run log.
 
@@ -39,7 +39,7 @@ with the full runtime included (FFmpeg, ffprobe, MediaMTX, UI).
 <a id="whats-new"></a>
 ## What’s new in 1.76.0-alpha.110
 
-The public release taken from this source build is `public-v0.2.6_alpha.110`.
+The public release taken from this source build is `public-v0.2.7_alpha.110`.
 
 The public repository now includes a dark-mode logo, a clearer overview of the public edition, new playout and tour captures, and issue forms for bug reports and feature requests.
 
@@ -130,9 +130,9 @@ Screens that belong to modules closed in this public edition are not shown here.
 
 ## Versioning
 
-Public release tags look like `public-v0.2.6_alpha.110`:
+Public release tags look like `public-v0.2.7_alpha.110`:
 
-- `public-v0.2.6` — version of the public edition;
+- `public-v0.2.7` — version of the public edition;
 - `_alpha.110` — the development alpha the build was taken from.
 
 Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.110*).
