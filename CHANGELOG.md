@@ -6,6 +6,14 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.4_alpha.110 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.110.
+- Skip on a stopped channel is refused (the channel stays off air); Skip button disabled while stopped.
+- In-app keyboard dialogs replace all browser pop-ups; an open dialog closes without sending if the channel or session changes.
+- Alerts hide credentials, sensitive query values and SRT passphrases.
+- Air command texts translated into all supported languages.
+
 ## public-v0.2.3_alpha.109 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.109.

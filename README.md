@@ -32,23 +32,23 @@ Onepa Air is professional playout software with live air, playlist control, a me
 
 ## Versioning
 
-Public release tags look like `public-v0.2.3_alpha.109`:
+Public release tags look like `public-v0.2.4_alpha.110`:
 
-- `public-v0.2.3` — version of the public edition;
-- `_alpha.109` — the development alpha the build was taken from.
+- `public-v0.2.4` — version of the public edition;
+- `_alpha.110` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.109*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.110*).
 
 ---
 
-## What’s new in 1.76.0-alpha.109
+## What’s new in 1.76.0-alpha.110
 
-The public release taken from this source build is `public-v0.2.3_alpha.109`.
+The public release taken from this source build is `public-v0.2.4_alpha.110`.
 
-- Stop, Take and Skip while on air, and Emergency, ask for confirmation in an in-app dialog that names the channel and the item on air. Focus starts on Cancel (Emergency: Confirm); Escape or Cancel sends nothing.
-- Transport buttons show an icon and a label; Emergency is as large as Take, with readable contrast in light and dark themes.
-- At the end of the playlist the channel uses the selected fill mode (standby or loop). The hold option is not offered in the public edition.
-- The start scripts check FFmpeg, MediaMTX and the data folder before starting and refuse to start if something is missing.
+- Skip on a stopped channel is refused and no longer puts the channel on air; the Skip button is disabled while the channel is stopped.
+- All remaining browser pop-ups (confirm, prompt, alert) are now in-app dialogs that work with the keyboard. If the channel or session changes while a dialog is open, it closes without sending anything.
+- Alerts hide credentials in URLs, sensitive query values and SRT passphrases, on screen and in exports.
+- Air command texts are translated into all supported languages.
 
 Public edition limits are unchanged: **1 channel**, max **1080p**, UI/API only on **127.0.0.1**, the **OnepaAir / EXPERIMENTAL** mark burned into the air output, **30 days** per start, administrator created on first start (no default password), one SRT or one RTMP destination.
 
