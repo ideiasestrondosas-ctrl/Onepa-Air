@@ -6,6 +6,12 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.6_alpha.110 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.110.
+- Added a dark-mode logo, clarified the public edition overview, and added forms for bug reports and feature requests.
+- Added a playout screenshot and a short tour captured in the public runtime with synthetic media.
+
 ## public-v0.2.5_alpha.110 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.110.
