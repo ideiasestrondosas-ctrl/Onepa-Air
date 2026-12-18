@@ -1,49 +1,38 @@
-# OnepaAir — Professional Software Playout
+<a id="top"></a>
+<p align="center"><img src="branding/onepa-air-lockup-light.svg" width="420" alt="Onepa Air"></p>
 
-![OnepaAir](branding/onepa-air-lockup-light.svg)
+### Professional playout, controlled from your browser.
 
-Technical names (binaries `onepa-*`, paths, `ONEPA_*` env, release assets) are unchanged until the planned identifier migration.
+Onepa Air is broadcast playout software for Windows and Linux: playlist control, media library,
+as-run logs and an operator console, with one SRT or RTMP output. The runtime runs locally; the UI is
+in a browser on the same machine. The public edition is a single-channel (1080p) experimental build
+with the full runtime included (FFmpeg, ffprobe, MediaMTX, UI).
 
-**Website:** https://onepaair.com
+[ Download latest ](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases/latest) · [ Screenshots ](#screenshots-live-ui) · [ What's in / out ](#public-edition--what-is-included-and-what-happens) · [ EULA ](./EULA.md) · [ Changelog ](./CHANGELOG.md) · [ Issues ](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)
 
-> **⚠️ EXPERIMENTAL.** All releases published in this repository are **experimental builds** taken from the ongoing alpha development line. They are provided for evaluation and testing only. They are **not** approved for unattended or production on-air use. Expect changes, rough edges and breaking updates between releases.
+<p align="center">
+  <img alt="status: experimental" src="https://img.shields.io/badge/status-experimental-orange">
+  <img alt="platform: Windows | Linux" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue">
+  <img alt="edition: 1 channel, 1080p" src="https://img.shields.io/badge/edition-1%20channel%20%C2%B7%201080p-blue">
+  <img alt="license: proprietary EULA" src="https://img.shields.io/badge/license-proprietary%20EULA-lightgrey">
+</p>
 
-> **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
+> [!WARNING]
+> **Experimental builds** — evaluation only; not approved for unattended or production on-air use.
+> **Subject to change** — names, tags, assets and docs may change without notice. See [EULA](./EULA.md).
+> Public edition: **1 ON AIR channel**, max **1080p**, **30 days per start**, mandatory **OnepaAir / EXPERIMENTAL** overlay,
+> **UI and API only on 127.0.0.1**, **one SRT or RTMP destination**.
 
-## License (visible to everyone)
+## Contents
 
-| Item | Value |
-|------|-------|
-| Type | Onepa Air **proprietary EULA** |
-| Status | **Pre-applied / assigned** in the public edition |
-| Limit | **1 ON AIR channel**, max **1080p**, mandatory overlay, **30 days per start**, UI/API on **127.0.0.1** only |
-| Full text | **[EULA.md](./EULA.md)** |
-| Short notice | **[LICENSE](./LICENSE)** |
+- [What’s new](#whats-new) · [Quick start](#quick-start) · [Requirements](#requirements) · [Public edition](#public-edition--what-is-included-and-what-happens) · [Screenshots](#screenshots-live-ui) · [Technical specification](#technical-specification-public-edition) · [Versioning](#versioning) · [License](#license) · [Support](#support) · [Credits](#credits)
 
-By downloading or using the binaries in this repository you accept the [EULA](./EULA.md). Source code is **not** distributed. No License Manager is needed for the 1-channel public edition.
-
----
-
-## Description
-
-Onepa Air is professional playout software with live air, playlist control, a media library, as-run logs and an operator console. The public edition runs **one channel** at up to **1080p**. Output protocols: SRT or RTMP, one destination. The receiver must accept the outbound connection; this edition does not listen on the LAN.
-
----
-
-## Versioning
-
-Public release tags look like `public-v0.2.4_alpha.110`:
-
-- `public-v0.2.4` — version of the public edition;
-- `_alpha.110` — the development alpha the build was taken from.
-
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.110*).
-
----
-
+<a id="whats-new"></a>
 ## What’s new in 1.76.0-alpha.110
 
-The public release taken from this source build is `public-v0.2.4_alpha.110`.
+The public release taken from this source build is `public-v0.2.5_alpha.110`.
+
+This update reorganizes the project README around downloads, quick start, and public edition limits.
 
 - Skip on a stopped channel is refused and no longer puts the channel on air; the Skip button is disabled while the channel is stopped.
 - All remaining browser pop-ups (confirm, prompt, alert) are now in-app dialogs that work with the keyboard. If the channel or session changes while a dialog is open, it closes without sending anything.
@@ -54,46 +43,25 @@ Public edition limits are unchanged: **1 channel**, max **1080p**, UI/API only o
 
 Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
----
+<a id="quick-start"></a>
+## Quick start (Windows | Linux)
 
-## Download
-
-Get the latest **full runtime** from the **[Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases)** page:
-
-| File | Contents |
-|------|----------|
-| `onepa-air-windows-amd64.zip` | Windows runtime (recommended) |
-| `onepa-air-linux-amd64.zip` | Linux runtime (recommended) |
-
-Each zip includes `onepa-control`, the Operator UI, MediaMTX, FFmpeg/ffprobe, config and start scripts. Use the zip. The control binary on its own does **not** include the package FFmpeg.
-
-Check integrity with `SHA256SUMS.txt`.
-
----
-
-## Install via UI (recommended)
-
-No install scripts are required for the day-to-day path: download the runtime from GitHub Releases in the browser, extract, start, and open the web UI.
+No install scripts are required for the day-to-day path: download the runtime from [Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases/latest) in the browser, extract, start, and open the web UI.
 
 | Step | Windows | Linux |
 |------|---------|-------|
 | 1. Get package | Releases → `onepa-air-windows-amd64.zip` | Releases → `onepa-air-linux-amd64.zip` |
 | 2. Start | Double-click `scripts\run.bat` | `bash scripts/run.sh` |
-| 3. Open | http://127.0.0.1:8080/ · create the administrator on first start | same |
+| 3. Open | http://127.0.0.1:8080/ | same |
 | 4. Stop later | `scripts\stop.bat` | `bash scripts/stop.sh` |
 
-1. Read and accept the **[EULA](./EULA.md)** (public edition: 1 channel).
-2. Extract the zip to a folder (for example `C:\OnepaAir` or `~/onepa-air`).
-3. Start the application on that machine and open the browser on the same machine.
-4. Create the administrator account on first start. There is no default password.
+Read and accept the [EULA](./EULA.md) before first use (1 channel, 1080p, 30 days per start, mandatory overlay, UI/API on 127.0.0.1). Extract the zip (for example `C:\OnepaAir` or `~/onepa-air`) and start on the machine that runs playout; open the browser on the same machine, or use an SSH tunnel to port 8080. There is no default password — the administrator is created on first start. No in-app update and no Host Admin in this edition.
 
-The UI and API listen only on `127.0.0.1`. This public edition has no in-app update step and no Host Admin page.
+Use the zip: each one includes `onepa-control`, the Operator UI, MediaMTX, FFmpeg/ffprobe, config and start scripts. The control binary on its own does **not** include the package FFmpeg. Check integrity with `SHA256SUMS.txt`.
 
----
+## Requirements
 
-## Linux requirements
-
-Minimum to install and run the Linux package:
+Windows 10/11 x64 needs no extra packages; the runtime is bundled. Minimum to install and run the Linux package:
 
 | Item | Minimum | Recommended |
 |------|---------|-------------|
@@ -104,7 +72,7 @@ Minimum to install and run the Linux package:
 | Free disk | 40 GB (package ~400 MB + media) | 80 GB |
 | GPU | Not required (software H.264 encode) | — |
 
-Also needed:
+Also needed on Linux:
 
 - `bash` and an unzip tool (`sudo apt install unzip` on Ubuntu/Debian if missing);
 - a browser on the same machine (the UI is loopback only; on a server without desktop use an SSH tunnel to port 8080);
@@ -112,26 +80,6 @@ Also needed:
 - outbound network to your one SRT or RTMP destination.
 
 Extract with `unzip` (keeps the executable bits), then `bash scripts/run.sh`. No root and no system packages beyond the above are needed: FFmpeg, ffprobe and MediaMTX are included.
-
----
-
-## Technical specification (public edition)
-
-| Item | Value |
-|------|-------|
-| Product | Onepa Air |
-| Status | **Experimental** (alpha builds) |
-| Platforms | Windows 10/11 x64; Linux x86_64 with glibc 2.28+ (see [Linux requirements](#linux-requirements)) |
-| Main target | Local evaluation on Windows or Linux |
-| Output protocols | One SRT or RTMP destination |
-| Maximum channels (public edition) | 1 |
-| Maximum resolution | 1920×1080 |
-| Interface | Browser on the same machine only (`http://127.0.0.1:8080/`) |
-| License | [Proprietary EULA](./EULA.md), public edition (1 channel) |
-| Support | Issues in this repository |
-| Source code | Closed (not distributed) |
-
----
 
 ## Public edition — what is included and what happens
 
@@ -144,11 +92,9 @@ Extract with `unzip` (keeps the executable bits), then `bash scripts/run.sh`. No
 - The UI and API listen only on **127.0.0.1**. SRT/RTMP output to one external destination is allowed.
 - Features that are off stay closed. Later public versions may open them one at a time; the changelog records each opening.
 
----
-
 ## Screenshots (live UI)
 
-These captures come from this public package, version 1.76.0-alpha.107. The public edition is one channel. The air output carries the mandatory overlay. Closed modules are not available here.
+These captures were taken from the public package. The public edition is one channel. The air output carries the mandatory overlay. Closed modules are not available here.
 
 The captures use a synthetic administrator created on first start. They do not show lab account names, local paths, or stream addresses.
 
@@ -166,7 +112,48 @@ Login on first start creates the administrator. The later screens use the same o
 
 Screens that belong to modules closed in this public edition are not shown here. Host Admin is also closed in this edition, so those facility screens are not published.
 
----
+## Technical specification (public edition)
+
+| Item | Value |
+|------|-------|
+| Product | Onepa Air |
+| Status | **Experimental** (alpha builds) |
+| Platforms | Windows 10/11 x64; Linux x86_64 with glibc 2.28+ (see [Requirements](#requirements)) |
+| Main target | Local evaluation on Windows or Linux |
+| Output protocols | One SRT or RTMP destination |
+| Maximum channels (public edition) | 1 |
+| Maximum resolution | 1920×1080 |
+| Interface | Browser on the same machine only (`http://127.0.0.1:8080/`) |
+| License | [Proprietary EULA](./EULA.md), public edition (1 channel) |
+| Support | Issues in this repository |
+| Source code | Closed (not distributed) |
+
+## Versioning
+
+Public release tags look like `public-v0.2.5_alpha.110`:
+
+- `public-v0.2.5` — version of the public edition;
+- `_alpha.110` — the development alpha the build was taken from.
+
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.110*).
+
+## License
+
+| Item | Value |
+|------|-------|
+| Type | Onepa Air **proprietary EULA** |
+| Status | **Pre-applied / assigned** in the public edition |
+| Limit | **1 ON AIR channel**, max **1080p**, mandatory overlay, **30 days per start**, UI/API on **127.0.0.1** only |
+| Full text | **[EULA.md](./EULA.md)** |
+| Short notice | **[LICENSE](./LICENSE)** |
+
+By downloading or using the binaries in this repository you accept the [EULA](./EULA.md). Source code is **not** distributed. No License Manager is needed for the 1-channel public edition.
+
+## Support
+
+Report bugs or ask for help in **[Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)**. Website: **[onepaair.com](https://onepaair.com)**.
+
+Do not share tokens, passwords or diagnostic files containing real credentials in Issues.
 
 ## Credits
 
@@ -183,11 +170,3 @@ Onepa Air is developed with implementation and independent review passes, then a
 | T3 Code | Review coordination across those passes |
 
 Public packages are built for Windows and Linux.
-
----
-
-## Support
-
-Report bugs or ask for help in **[Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)**.
-
-Do not share tokens, passwords or diagnostic files containing real credentials in Issues.
