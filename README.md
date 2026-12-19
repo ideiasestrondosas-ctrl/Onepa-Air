@@ -66,7 +66,7 @@ Read and accept the [EULA](./EULA.md) before first use. Check integrity with `SH
 
 | Screen | Preview |
 |--------|---------|
-| **Login** — first start: create the administrator; there is no default password. | ![First start: create the administrator; there is no default password.](screenshots/01_login.png) |
+| **Login** — sign in; on first start you create the administrator (there is no default password). | ![Sign-in screen; on first start you create the administrator.](screenshots/01_login.png) |
 | **Media library** — upload clips or folders to your media library. | ![Upload clips or folders to your media library.](screenshots/04_library.png) |
 | **As-Run** — review playback history by date, title or status. | ![Review playback history by date, title or status.](screenshots/08_asrun.png) |
 | **Settings** — main settings: project frame rate, aspect ratio and canvas size. | ![Main settings: project frame rate, aspect ratio and canvas size.](screenshots/10_settings.png) |
@@ -114,7 +114,7 @@ Also needed on Linux:
 <a id="whats-new"></a>
 ## What’s new in 1.76.0-alpha.111
 
-The public release is `public-v0.2.10_alpha.111`.
+The public release is `public-v0.2.11_alpha.111`.
 
 - Saving only some settings no longer resets the others: a partial settings update keeps every field it does not name.
 - Updates and rollbacks back up the settings and data files with their permissions, and check them on restore.
@@ -128,9 +128,9 @@ Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ## Versioning
 
-Public release tags look like `public-v0.2.10_alpha.111`:
+Public release tags look like `public-v0.2.11_alpha.111`:
 
-- `public-v0.2.10` — version of the public edition;
+- `public-v0.2.11` — version of the public edition;
 - `_alpha.111` — the development alpha the build was taken from.
 
 Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.111*).
