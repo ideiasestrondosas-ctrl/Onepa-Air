@@ -6,14 +6,13 @@
   </picture>
 </p>
 
-### Professional playout, controlled from your browser.
+<h1 align="center">Onepa Air</h1>
 
-Onepa Air is broadcast playout software for Windows and Linux: playlist control, media library,
-as-run logs and an operator console, with one SRT or RTMP output. The runtime runs locally; the UI is
-in a browser on the same machine. The public edition is a single-channel (1080p) experimental build
-with the full runtime included (FFmpeg, ffprobe, MediaMTX, UI).
+**Professional playout, controlled from your browser.**
 
-[ Download latest ](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases/latest) · [ Screenshots ](#screenshots-live-ui) · [ What's in / out ](#public-edition--what-is-included-and-what-happens) · [ EULA ](./EULA.md) · [ Changelog ](./CHANGELOG.md) · [ Issues ](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)
+Build a playlist, run a channel and see what played — from a browser on your own machine. Onepa Air runs playout locally on Windows or Linux; the full runtime (FFmpeg, ffprobe, MediaMTX, API and Operator UI) is included in the zip. The UI and API listen only on `127.0.0.1`, so open the browser on that machine or use an SSH tunnel.
+
+**[Download latest](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases/latest)** · [Quick start](#quick-start) · [Screenshots](#screenshots-live-ui) · [EULA](./EULA.md) · [Changelog](./CHANGELOG.md) · [Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)
 
 <p align="center">
   <img alt="status: experimental" src="https://img.shields.io/badge/status-experimental-orange">
@@ -28,27 +27,26 @@ with the full runtime included (FFmpeg, ffprobe, MediaMTX, UI).
 > Public edition: **1 ON AIR channel**, max **1080p**, **30 days per start**, mandatory **OnepaAir / EXPERIMENTAL** overlay,
 > **UI and API only on 127.0.0.1**, **one SRT or RTMP destination**.
 
-<p align="center"><a href="screenshots/tour.gif"><img src="screenshots/02_playout.png" width="860" alt="Onepa Air alpha.110 showing a synthetic clip playing in the rundown and the channel on air"></a></p>
+<p align="center"><a href="screenshots/tour.gif"><img src="screenshots/02_playout.png" width="860" alt="Onepa Air showing a demo clip playing in the rundown and the channel on air"></a></p>
 
-[Watch the 12-second tour](screenshots/tour.gif) from sign-in and the media library to the active rundown and as-run log.
+A demo clip is playing. The rundown shows what's on air and what's next. [Watch the 12-second tour](screenshots/tour.gif)
 
 ## Contents
 
-- [What’s new](#whats-new) · [Quick start](#quick-start) · [Why Onepa Air](#why-onepa-air) · [Requirements](#requirements) · [Public edition](#public-edition--what-is-included-and-what-happens) · [Screenshots](#screenshots-live-ui) · [Versioning](#versioning) · [License](#license) · [Support and feedback](#support-and-feedback) · [Credits](#credits)
+- [What Onepa Air does](#what-onepa-air-does) · [Quick start](#quick-start) · [Screenshots](#screenshots-live-ui) · [How Onepa Air works](#how-onepa-air-works) · [Public edition](#public-edition--what-is-included-and-what-happens) · [Requirements](#requirements) · [What’s new](#whats-new) · [Versioning](#versioning) · [License](#license) · [Questions](#questions) · [Support and feedback](#support-and-feedback) · [Credits](#credits)
 
-<a id="whats-new"></a>
-## What’s new in 1.76.0-alpha.111
+<a id="why-onepa-air"></a>
+## What Onepa Air does
 
-The public release taken from this source build is `public-v0.2.9_alpha.111`.
+Onepa Air is broadcast playout software that runs on your own computer. You add clips and build playlists in the library, start the channel, follow it in the browser, and review the as-run log.
 
-- Saving only some settings no longer resets the others: a partial settings update keeps every field it does not name.
-- Updates and rollbacks back up the settings and data files with their permissions, and check them on restore.
-- Windows updates stop playout only after the new version is downloaded, and start it again if copying the data fails.
-- More reliable Windows tests (temporary files stay in the test folder).
+- Build clip and gap playlists and run one channel on air.
+- Import and organise clips in the media library.
+- Follow playout in the browser monitor and review the as-run log.
+- Send one SRT or RTMP output to the destination you configure.
+- Evaluate the Windows or Linux runtime with FFmpeg, ffprobe and MediaMTX included.
 
-Public edition limits are unchanged: **1 channel**, max **1080p**, UI/API only on **127.0.0.1**, the **OnepaAir / EXPERIMENTAL** mark burned into the air output, **30 days** per start, administrator created on first start (no default password), one SRT or one RTMP destination.
-
-Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
+This public edition is an **experimental, single-channel** evaluation build; the exact limits and included features are in [Public edition](#public-edition--what-is-included-and-what-happens) and the [EULA](./EULA.md).
 
 <a id="quick-start"></a>
 ## Quick start (Windows | Linux)
@@ -62,16 +60,36 @@ No install scripts are required for the day-to-day path: download the runtime fr
 | 3. Open | http://127.0.0.1:8080/ | same |
 | 4. Stop later | `scripts\stop.bat` | `bash scripts/stop.sh` |
 
-Read and accept the [EULA](./EULA.md) before first use (1 channel, 1080p, 30 days per start, mandatory overlay, UI/API on 127.0.0.1). Extract the zip (for example `C:\OnepaAir` or `~/onepa-air`) and start on the machine that runs playout; open the browser on the same machine, or use an SSH tunnel to port 8080. There is no default password — the administrator is created on first start. No in-app update and no Host Admin in this edition.
+Read and accept the [EULA](./EULA.md) before first use. Check integrity with `SHA256SUMS.txt`. Extract the zip to a folder on the machine that runs playout (for example `C:\OnepaAir` or `~/onepa-air`); on Linux, extract with `unzip` to preserve executable permissions. Start it and open the local UI from step 3 on that machine (or via an SSH tunnel to port 8080). There is no default password — the administrator is created on first start. No Host Admin, in-app update or built-in backup in this edition.
 
-Use the zip: each one includes `onepa-control`, the Operator UI, MediaMTX, FFmpeg/ffprobe, config and start scripts. The control binary on its own does **not** include the package FFmpeg. Check integrity with `SHA256SUMS.txt`.
+## Screenshots (live UI)
 
-## Why Onepa Air
+| Screen | Preview |
+|--------|---------|
+| **Login** — first start: create the administrator; there is no default password. | ![First start: create the administrator; there is no default password.](screenshots/01_login.png) |
+| **Media library** — upload clips or folders to your media library. | ![Upload clips or folders to your media library.](screenshots/04_library.png) |
+| **As-Run** — review playback history by date, title or status. | ![Review playback history by date, title or status.](screenshots/08_asrun.png) |
+| **Settings** — main settings: project frame rate, aspect ratio and canvas size. | ![Main settings: project frame rate, aspect ratio and canvas size.](screenshots/10_settings.png) |
 
-- Operate playlists, manage the media library, and review as-run logs in the browser.
-- Run the local Windows or Linux package with FFmpeg, ffprobe, and MediaMTX included.
-- Send one SRT or RTMP output and follow playback in the operator monitor.
-- Evaluate a single channel with both the operator UI and API bound to loopback.
+Captures from the public package with a synthetic administrator. Screens for modules closed in this edition (and Host Admin) are not shown.
+
+## How Onepa Air works
+
+1. **Add media and build a playlist** — import clips into the library and arrange them in clip or gap playlists.
+2. **Start the channel** — the local runtime plays the rundown and sends the output to your destination.
+3. **Follow it in the browser** — check the playlist state, as-run, status and alerts (use an SSH tunnel on a remote machine).
+4. **Operate the live channel** — use Take, Next, Emergency and Stop while the single channel is on air.
+
+## Public edition — what is included and what happens
+
+| On | Off until a later public release |
+|----|----------------------------------|
+| Local login, first-run administrator, 1 channel, library, playlists (clip and gap), Start/Stop/Take/Next/Emergency, one SRT or RTMP output, monitor, as-run, status, alerts, logs, basic settings, 17 languages | CG, client logo, EPG, schedule, live inputs, continuous output, multiple destinations, SCTE, BXF/MOS, QC, external metadata, reports, extra users, 2FA, HA, commercial licence, Host Admin, updates, backup, hardware profiles, captions |
+
+- The **OnepaAir / EXPERIMENTAL** mark is burned into every public air output. It cannot be turned off in this edition.
+- Each process start runs for **30 days**. The UI and the log warn at 24 hours and at 1 hour. At 30 days the channel stops, the server exits, and the launcher does not restart it. Start the application again to begin a new 30-day run.
+- The UI and API listen only on **127.0.0.1**. SRT/RTMP output to one external destination is allowed.
+- Features that are off stay closed. Later public versions may open them one at a time; the changelog records each opening.
 
 ## Requirements
 
@@ -93,44 +111,26 @@ Also needed on Linux:
 - free local ports 8080, 1935, 8888, 8890 and 9997 (all bound to 127.0.0.1);
 - outbound network to your one SRT or RTMP destination.
 
-Extract with `unzip` (keeps the executable bits), then `bash scripts/run.sh`. No root and no system packages beyond the above are needed: FFmpeg, ffprobe and MediaMTX are included.
+<a id="whats-new"></a>
+## What’s new in 1.76.0-alpha.111
 
-## Public edition — what is included and what happens
+The public release is `public-v0.2.10_alpha.111`.
 
-| On | Off until a later public release |
-|----|----------------------------------|
-| Local login, first-run administrator, 1 channel, library, playlists (clip and gap), Start/Stop/Take/Next/Emergency, one SRT or RTMP output, monitor, as-run, status, alerts, logs, basic settings, 17 languages | CG, client logo, EPG, schedule, live inputs, continuous output, multiple destinations, SCTE, BXF/MOS, QC, external metadata, reports, extra users, 2FA, HA, commercial licence, Host Admin, updates, backup, hardware profiles, captions |
+- Saving only some settings no longer resets the others: a partial settings update keeps every field it does not name.
+- Updates and rollbacks back up the settings and data files with their permissions, and check them on restore.
+- Windows updates stop playout only after the new version is downloaded, and start it again if copying the data fails.
+- More reliable Windows tests (temporary files stay in the test folder).
+- The README has a clearer product overview, quick start, screenshots, workflow, public-edition limits and FAQ.
+- Captions and image descriptions now match the published screenshots.
+- The public-edition limits and support terms are easier to find.
 
-- The **OnepaAir / EXPERIMENTAL** mark is burned into every public air output. It cannot be turned off in this edition.
-- Each process start runs for **30 days**. The UI and the log warn at 24 hours and at 1 hour. At 30 days the channel stops, the server exits, and the launcher does not restart it. Start the application again to begin a new 30-day run.
-- The UI and API listen only on **127.0.0.1**. SRT/RTMP output to one external destination is allowed.
-- Features that are off stay closed. Later public versions may open them one at a time; the changelog records each opening.
-
-## Screenshots (live UI)
-
-These captures were taken from the public package. The public edition is one channel. The air output carries the mandatory overlay. Closed modules are not available here.
-
-The captures use a synthetic administrator created on first start. They do not show lab account names, local paths, or stream addresses.
-
-### Operator screens in this public edition
-
-| Screen | Preview |
-|--------|---------|
-| Login | ![Login](screenshots/01_login.png) |
-| Playout / controls | ![Playout](screenshots/02_playout.png) |
-| Media library | ![Library](screenshots/04_library.png) |
-| As-Run | ![As-Run](screenshots/08_asrun.png) |
-| Settings | ![Settings](screenshots/10_settings.png) |
-
-Login on first start creates the administrator. The later screens use the same operator console for the modules that stay open: playlist control, library, as-run and basic settings.
-
-Screens that belong to modules closed in this public edition are not shown here. Host Admin is also closed in this edition, so those facility screens are not published.
+Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ## Versioning
 
-Public release tags look like `public-v0.2.9_alpha.111`:
+Public release tags look like `public-v0.2.10_alpha.111`:
 
-- `public-v0.2.9` — version of the public edition;
+- `public-v0.2.10` — version of the public edition;
 - `_alpha.111` — the development alpha the build was taken from.
 
 Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.111*).
@@ -145,15 +145,55 @@ Each release note names the exact source build (for example *OnepaAir v1.76.0-al
 | Full text | **[EULA.md](./EULA.md)** |
 | Short notice | **[LICENSE](./LICENSE)** |
 
-By downloading or using the binaries in this repository you accept the [EULA](./EULA.md). Source code is **not** distributed. No License Manager is needed for the 1-channel public edition.
+By downloading or using the binaries in this repository you accept the [EULA](./EULA.md). Source code is **not** distributed. No License Manager is needed for the 1-channel public edition. Do not alter the packaged MediaMTX configuration or replace the packaged FFmpeg (EULA 1.6).
 
-[Back to top](#top)
+## Questions
+
+<details>
+<summary>Do I need to install FFmpeg, ffprobe or MediaMTX?</summary>
+
+No. The zip includes the runtime, UI, FFmpeg, ffprobe and MediaMTX. On Linux x86_64 you need `bash`, `unzip`, glibc 2.28 or newer, and a browser or an SSH tunnel to port 8080. Do not replace the packaged FFmpeg or change the packaged MediaMTX configuration (EULA 1.6).
+
+</details>
+
+<details>
+<summary>Is there a default login?</summary>
+
+No. On first start the login screen asks you to create the administrator.
+
+</details>
+
+<details>
+<summary>Where does Onepa Air run?</summary>
+
+On the Windows or Linux machine where you extract the zip; FFmpeg, ffprobe and MediaMTX run from the package on that machine.
+
+</details>
+
+<details>
+<summary>Why can I only open the UI locally?</summary>
+
+The public edition binds the UI and API to `127.0.0.1` only. On a server without a desktop, use an SSH tunnel to port 8080.
+
+</details>
+
+<details>
+<summary>Can I run more than one channel or above 1080p?</summary>
+
+Not in the public edition: the [EULA](./EULA.md) §1.2–1.3 allows one ON AIR channel at up to 1080p. Capacity beyond one ON AIR channel needs a separate commercial licence (EULA §1.3).
+
+</details>
+
+<details>
+<summary>How do I update?</summary>
+
+There is no in-app update or built-in backup in the public edition. Download a newer zip from [Releases](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/releases/latest) and read its release notes. Installing an update means accepting the EULA in force at that time, unless stated otherwise (EULA §8).
+
+</details>
 
 ## Support and feedback
 
-Report bugs or ask for help in **[Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)**. For product information, visit **[onepaair.com](https://onepaair.com)**.
-
-Do not share tokens, passwords or diagnostic files containing real credentials in Issues.
+Support is limited, with no guaranteed SLA. Report bugs in **[Issues](https://github.com/ideiasestrondosas-ctrl/Onepa-Air/issues)**. Never post tokens, passwords or personal data in public Issues. For product information visit **[onepaair.com](https://onepaair.com)**.
 
 ## Credits
 
@@ -174,4 +214,4 @@ Onepa Air is developed with implementation and independent review passes, then a
 
 </details>
 
-Public packages are built for Windows and Linux.
+[Back to top](#top)
