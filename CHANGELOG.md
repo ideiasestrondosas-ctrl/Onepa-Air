@@ -6,6 +6,13 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.9_alpha.111 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.111.
+- A partial settings update keeps every field it does not name.
+- Updates and rollbacks back up settings and data files with their permissions.
+- Windows updates stop playout only after the download and restart it if the data copy fails.
+
 ## public-v0.2.8_alpha.110 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.110.

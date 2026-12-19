@@ -37,16 +37,14 @@ with the full runtime included (FFmpeg, ffprobe, MediaMTX, UI).
 - [What’s new](#whats-new) · [Quick start](#quick-start) · [Why Onepa Air](#why-onepa-air) · [Requirements](#requirements) · [Public edition](#public-edition--what-is-included-and-what-happens) · [Screenshots](#screenshots-live-ui) · [Versioning](#versioning) · [License](#license) · [Support and feedback](#support-and-feedback) · [Credits](#credits)
 
 <a id="whats-new"></a>
-## What’s new in 1.76.0-alpha.110
+## What’s new in 1.76.0-alpha.111
 
-The public release taken from this source build is `public-v0.2.8_alpha.110`.
+The public release taken from this source build is `public-v0.2.9_alpha.111`.
 
-The public repository now includes a dark-mode logo, a clearer overview of the public edition, new playout and tour captures, and issue forms for bug reports and feature requests.
-
-- Skip on a stopped channel is refused and no longer puts the channel on air; the Skip button is disabled while the channel is stopped.
-- All remaining browser pop-ups (confirm, prompt, alert) are now in-app dialogs that work with the keyboard. If the channel or session changes while a dialog is open, it closes without sending anything.
-- Alerts hide credentials in URLs, sensitive query values and SRT passphrases, on screen and in exports.
-- Air command texts are translated into all supported languages.
+- Saving only some settings no longer resets the others: a partial settings update keeps every field it does not name.
+- Updates and rollbacks back up the settings and data files with their permissions, and check them on restore.
+- Windows updates stop playout only after the new version is downloaded, and start it again if copying the data fails.
+- More reliable Windows tests (temporary files stay in the test folder).
 
 Public edition limits are unchanged: **1 channel**, max **1080p**, UI/API only on **127.0.0.1**, the **OnepaAir / EXPERIMENTAL** mark burned into the air output, **30 days** per start, administrator created on first start (no default password), one SRT or one RTMP destination.
 
@@ -130,12 +128,12 @@ Screens that belong to modules closed in this public edition are not shown here.
 
 ## Versioning
 
-Public release tags look like `public-v0.2.8_alpha.110`:
+Public release tags look like `public-v0.2.9_alpha.111`:
 
-- `public-v0.2.8` — version of the public edition;
-- `_alpha.110` — the development alpha the build was taken from.
+- `public-v0.2.9` — version of the public edition;
+- `_alpha.111` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.110*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.111*).
 
 ## License
 
