@@ -112,28 +112,23 @@ Also needed on Linux:
 - outbound network to your one SRT or RTMP destination.
 
 <a id="whats-new"></a>
-## What’s new in 1.76.0-alpha.111
+## What’s new in 1.76.0-alpha.112
 
-The public release is `public-v0.2.11_alpha.111`.
+The public release is `public-v0.2.12_alpha.112`.
 
-- Saving only some settings no longer resets the others: a partial settings update keeps every field it does not name.
-- Updates and rollbacks back up the settings and data files with their permissions, and check them on restore.
-- Windows updates stop playout only after the new version is downloaded, and start it again if copying the data fails.
-- More reliable Windows tests (temporary files stay in the test folder).
-- The README has a clearer product overview, quick start, screenshots, workflow, public-edition limits and FAQ.
-- Captions and image descriptions now match the published screenshots.
-- The public-edition limits and support terms are easier to find.
+- The setup wizard saves the channel capacity again (step 1 works; capacity stays capped at one channel).
+- Slow playout ticks (over 250 ms) now record lock wait and per-phase timing in `/api/health/live` (`tick.slow`) and in the log, to help diagnose stutters.
 
 Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ## Versioning
 
-Public release tags look like `public-v0.2.11_alpha.111`:
+Public release tags look like `public-v0.2.12_alpha.112`:
 
-- `public-v0.2.11` — version of the public edition;
-- `_alpha.111` — the development alpha the build was taken from.
+- `public-v0.2.12` — version of the public edition;
+- `_alpha.112` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.111*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.112*).
 
 ## License
 
