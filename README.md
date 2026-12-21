@@ -112,23 +112,22 @@ Also needed on Linux:
 - outbound network to your one SRT or RTMP destination.
 
 <a id="whats-new"></a>
-## What’s new in 1.76.0-alpha.113
+## What’s new in 1.76.0-alpha.114
 
-The public release is `public-v0.2.13_alpha.113`.
+The public release is `public-v0.2.14_alpha.114`.
 
-- Clip-boundary restarts now log the reason they were taken, to help diagnose pauses between clips.
-- New opt-in `ONEPA_AIR_AV_TAIL_TRIM=1` (off by default): when a clip's audio runs longer than its video, the tail is trimmed so the join does not freeze the picture. Nothing changes unless you set it.
+- Internal test and build reliability improvements (no change to public edition behaviour).
 
 Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ## Versioning
 
-Public release tags look like `public-v0.2.13_alpha.113`:
+Public release tags look like `public-v0.2.14_alpha.114`:
 
-- `public-v0.2.13` — version of the public edition;
-- `_alpha.113` — the development alpha the build was taken from.
+- `public-v0.2.14` — version of the public edition;
+- `_alpha.114` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.113*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.114*).
 
 ## License
 
