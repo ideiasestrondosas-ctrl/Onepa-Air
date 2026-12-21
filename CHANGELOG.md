@@ -6,6 +6,12 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.13_alpha.113 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.113.
+- Clip-boundary restarts now log the reason they were taken, to help diagnose pauses between clips.
+- New opt-in setting `ONEPA_AIR_AV_TAIL_TRIM=1` (**off by default**): when a clip's audio runs longer than its video, the tail is trimmed so the join does not freeze the picture. Behaviour is unchanged unless you turn it on.
+
 ## public-v0.2.12_alpha.112 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.112.

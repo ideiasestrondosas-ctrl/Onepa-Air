@@ -112,23 +112,23 @@ Also needed on Linux:
 - outbound network to your one SRT or RTMP destination.
 
 <a id="whats-new"></a>
-## What’s new in 1.76.0-alpha.112
+## What’s new in 1.76.0-alpha.113
 
-The public release is `public-v0.2.12_alpha.112`.
+The public release is `public-v0.2.13_alpha.113`.
 
-- The setup wizard saves the channel capacity again (step 1 works; capacity stays capped at one channel).
-- Slow playout ticks (over 250 ms) now record lock wait and per-phase timing in `/api/health/live` (`tick.slow`) and in the log, to help diagnose stutters.
+- Clip-boundary restarts now log the reason they were taken, to help diagnose pauses between clips.
+- New opt-in `ONEPA_AIR_AV_TAIL_TRIM=1` (off by default): when a clip's audio runs longer than its video, the tail is trimmed so the join does not freeze the picture. Nothing changes unless you set it.
 
 Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ## Versioning
 
-Public release tags look like `public-v0.2.12_alpha.112`:
+Public release tags look like `public-v0.2.13_alpha.113`:
 
-- `public-v0.2.12` — version of the public edition;
-- `_alpha.112` — the development alpha the build was taken from.
+- `public-v0.2.13` — version of the public edition;
+- `_alpha.113` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.112*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.113*).
 
 ## License
 
