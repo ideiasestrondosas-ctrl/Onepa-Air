@@ -6,6 +6,18 @@ Releases published in the public Onepa Air repository.
 
 > **Subject to change.** While the product is experimental, everything published in this repository — binaries, assets, links, release tags, names and documentation — may be changed, renamed, moved or removed at any time without notice. The Licensor is not responsible for allocations, links, mirrors or attributions made by third parties to any of it. Names, tags and links are only considered stable from the final (non-experimental) release onwards.
 
+## public-v0.2.15_alpha.116 (EXPERIMENTAL)
+
+- **Source build:** OnepaAir v1.76.0-alpha.116 (includes the changes of alpha.115, which had no public release).
+- **Emergency** really goes on air and stays until you leave it with Take or Start.
+- **Library:** a video deleted from the watched folder is no longer shown as available, and comes back when the file does. Deleting only removes files inside the library folders. Cover files are no longer accepted in new playlists.
+- **Folder move:** when a file cannot be copied (a full disk, for example), the source folder is kept and the error is shown. Earlier versions deleted the original anyway.
+- **Media server:** MediaMTX is started again by itself if it stops working.
+- **Windows package:** folders with spaces work, `stop.bat` reports its result correctly, and a second `run.bat` is refused.
+- **Security:** an account marked to change its password can do nothing else until it does.
+- **Linux:** stopping a child process can no longer end the control itself.
+- **Low-bitrate warnings** clear by themselves when the output is good again, and watching the media folder uses much less CPU.
+
 ## public-v0.2.14_alpha.114 (EXPERIMENTAL)
 
 - **Source build:** OnepaAir v1.76.0-alpha.114.

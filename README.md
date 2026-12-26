@@ -104,30 +104,38 @@ Windows 10/11 x64 needs no extra packages; the runtime is bundled. Minimum to in
 | Free disk | 40 GB (package ~400 MB + media) | 80 GB |
 | GPU | Not required (software H.264 encode) | — |
 
+One channel at 1080p25 was also observed running on a 2 vCPU cloud server (CPU median 63%, 95th percentile 86%). That leaves no reliable headroom for concurrent encoding, such as the preview or importing media while on air, so 4 vCPU stays the minimum.
+
 Also needed on Linux:
 
 - `bash` and an unzip tool (`sudo apt install unzip` on Ubuntu/Debian if missing);
 - a browser on the same machine (the UI is loopback only; on a server without desktop use an SSH tunnel to port 8080);
-- free local ports 8080, 1935, 8888, 8890 and 9997 (all bound to 127.0.0.1);
+- free local ports 8080, 1935, 8554, 8888, 8890 and 9997 (all bound to 127.0.0.1);
 - outbound network to your one SRT or RTMP destination.
 
 <a id="whats-new"></a>
-## What’s new in 1.76.0-alpha.114
+## What’s new in 1.76.0-alpha.116
 
-The public release is `public-v0.2.14_alpha.114`.
+The public release is `public-v0.2.15_alpha.116`. It also brings the changes of alpha.115, which had no public release.
 
-- Internal test and build reliability improvements (no change to public edition behaviour).
+- **Emergency** really goes on air and stays until you leave it with Take or Start.
+- **Library:** a video deleted from the watched folder is no longer shown as available, and comes back when the file does. Deleting only removes files inside the library folders. Cover files are no longer accepted in new playlists.
+- **Media server:** MediaMTX is started again by itself if it stops working.
+- **Windows package:** folders with spaces work, `stop.bat` reports its result correctly, and a second `run.bat` is refused.
+- **Security:** an account marked to change its password can do nothing else until it does.
+- **Linux:** stopping a child process can no longer end the control itself.
+- **Low-bitrate warnings** clear by themselves when the output is good again, and watching the media folder uses much less CPU.
 
 Earlier public notes remain in [CHANGELOG.md](./CHANGELOG.md).
 
 ## Versioning
 
-Public release tags look like `public-v0.2.14_alpha.114`:
+Public release tags look like `public-v0.2.15_alpha.116`:
 
-- `public-v0.2.14` — version of the public edition;
-- `_alpha.114` — the development alpha the build was taken from.
+- `public-v0.2.15` — version of the public edition;
+- `_alpha.116` — the development alpha the build was taken from.
 
-Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.114*).
+Each release note names the exact source build (for example *OnepaAir v1.76.0-alpha.116*).
 
 ## License
 
